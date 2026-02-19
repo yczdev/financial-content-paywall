@@ -1,0 +1,204 @@
+/* --- Global Styles & Body --- */
+:root {
+    --primary-color: #007bff;
+    --primary-hover: #0056b3;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --light-gray: #f8f9fa;
+    --border-color: #dee2e6;
+    --text-color: #212529;
+    --text-muted: #6c757d;
+    --background-color: #f8f9fa;
+    --white: #ffffff;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 960px;
+    margin: 2.5em auto;
+    padding: 0 1.5em;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    background-color: var(--white);
+    padding: 1em 2em;
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: 500;
+    margin-right: 1.5em;
+    padding: 0.5em 0;
+    transition: color 0.2s ease;
+}
+
+.navbar a:hover {
+    color: var(--primary-hover);
+}
+
+.user-actions .welcome-msg {
+    margin-right: 1.5em;
+    color: var(--text-muted);
+}
+
+.btn {
+    display: inline-block;
+    font-weight: 500;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    border: 1px solid transparent;
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    border-radius: 0.3rem;
+    text-decoration: none;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-primary { color: var(--white); background-color: var(--primary-color); border-color: var(--primary-color); }
+.btn-primary:hover { background-color: var(--primary-hover); }
+.btn-success { color: var(--white); background-color: var(--success-color); border-color: var(--success-color); }
+.btn-danger { color: var(--white); background-color: var(--danger-color); border-color: var(--danger-color); }
+
+
+/* --- Article List Styles --- */
+.page-title {
+    margin-bottom: 1.5em;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5em;
+    font-weight: 300;
+    font-size: 2.5rem;
+}
+
+.article-card {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.5em 2em;
+    margin-bottom: 1.5em;
+    transition: box-shadow 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+
+.article-card:hover {
+    box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+    transform: translateY(-5px);
+}
+
+.article-card-link { text-decoration: none; color: inherit; }
+.article-card h3 { margin-top: 0; color: var(--primary-color); }
+
+/* --- Article Detail Styles --- */
+.article-detail .content {
+    white-space: pre-wrap;
+    background-color: var(--white);
+    padding: 2.5em;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 2em;
+    font-weight: 500;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+/* --- Form Styles (Login/Register) --- */
+.form-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.form-container {
+    width: 380px;
+    padding: 2.5em;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: var(--white);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.form-group { margin-bottom: 1.5em; }
+.form-group label { display: block; margin-bottom: 0.5em; font-weight: 500; color: var(--text-muted); }
+.form-group input { width: 100%; padding: 0.8em; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; }
+.extra-links { text-align: center; margin-top: 1.5em; }
+
+
+/* --- Message Box Styles --- */
+.message-box {
+    text-align: center;
+    max-width: 500px;
+    margin: 5em auto;
+    padding: 2.5em;
+    border-radius: 8px;
+}
+
+.error-message, .message-box-cancel, .payment-success-box {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* --- SPECIAL STYLES FOR PAYMENT SUCCESS PAGE --- */
+.payment-success-box {
+    padding: 3em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.success-checkmark {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: block;
+    stroke-width: 2;
+    stroke: var(--success-color);
+    stroke-miterlimit: 10;
+    margin: 0 auto 20px auto;
+    box-shadow: inset 0px 0px 0px var(--success-color);
+    animation: fill .4s ease-in-out .4s forwards, scale .3s ease-in-out .9s both;
+}
+.success-checkmark__circle {
+    stroke-dasharray: 166;
+    stroke-dashoffset: 166;
+    stroke-width: 2;
+    stroke-miterlimit: 10;
+    stroke: var(--success-color);
+    fill: none;
+    animation: stroke .6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+.success-checkmark__check {
+    transform-origin: 50% 50%;
+    stroke-dasharray: 48;
+    stroke-dashoffset: 48;
+    /* THIS IS THE FIX: Set the checkmark color to white */
+    stroke: var(--white);
+    animation: stroke .3s cubic-bezier(0.65, 0, 0.45, 1) .8s forwards;
+}
+
+@keyframes stroke {
+    100% { stroke-dashoffset: 0; }
+}
+@keyframes scale {
+    0%, 100% { transform: none; }
+    50% { transform: scale3d(1.1, 1.1, 1); }
+}
+@keyframes fill {
+    100% { box-shadow: inset 0px 0px 0px 40px var(--success-color); }
+}
