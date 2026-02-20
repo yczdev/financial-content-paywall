@@ -1,4 +1,4 @@
-# Financial Content Subscription Platform
+# ContentMonetize: RBAC Subscription System
 
 A full-stack web application designed to manage and monetize digital content using a tier-based subscription model. This project demonstrates secure user authentication, Role-Based Access Control (RBAC), and real-time payment processing to grant users access to premium financial data.
 
